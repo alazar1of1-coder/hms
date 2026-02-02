@@ -1,0 +1,8 @@
+
+{
+  "name": "MediSphere HMS",
+  "description": "A comprehensive, AI-powered Hospital Management System featuring patient records, doctor scheduling, pharmacy inventory, billing analytics, and Gemini-driven diagnostic assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
